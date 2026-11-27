@@ -1,6 +1,10 @@
 
 # Pangenome
 
+- 2026 [Pan-genome-based resequencing of 2,320 accessions reveals structural variations and accelerates breeding advances in cultivated peanut](https://www.nature.com/articles/s41588-026-02765)   [Code avail](https://github.com/Yedomon/pangenome/tree/main/Peanut-pangenome-main)
+
+
+
 [A sorghum pangenome reference improves global crop trait discovery](https://www.nature.com/articles/s41586-026-10229-9#Sec9)
 
 > A pangenome graph was constructed for each chromosome using Minigraph-Cactus and default settings (v.2.9.3)76 with the BTx623 V5 genome as the primary reference. Clipped chromosome graphs were merged and prepared for visualization using vg (v.1.59.0)77. We used ODGI (v.0.9.0)78 to inspect representation of each genome across the graph and sequenceTubeMap (v.0.1.0)79 to visualize variation in genomic regions of interest. For the dhurrin BGC and SH1 loci, we further processed this graph with vg and vcfwave (vcflib v.1.0.10)80 to reduce allelic complexity and retain only variants ≥5 kb and ≥1 kb in length, respectively.
