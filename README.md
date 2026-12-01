@@ -1,6 +1,6 @@
 
 # Pangenome
-
+- 2026 [A pan-genome transposable element library reveals their evolutionary dynamics and associated regulatory and epigenomic variations in soybean](https://www.cell.com/plant-communications/fulltext/S2590-3462(26)00514-6) [Code](https://github.com/Guangqi-He/soybean-panTE-analysis)
 - 2026 [Pan-genome-based resequencing of 2,320 accessions reveals structural variations and accelerates breeding advances in cultivated peanut](https://www.nature.com/articles/s41588-026-02765)   [Code avail](https://github.com/Yedomon/pangenome/tree/main/Peanut-pangenome-main)
 
 
